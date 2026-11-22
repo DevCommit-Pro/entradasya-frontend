@@ -1,0 +1,8 @@
+[
+  { "id": "u-cli-1", "name": "Camila Rojas", "email": "cliente@entradasya.bo", "password": "entradas123", "role": "customer" },
+  { "id": "u-cli-2", "name": "Andrea Vargas", "email": "andrea.vargas@entradasya.bo", "password": "entradas123", "role": "customer" },
+  { "id": "u-cli-3", "name": "Luis Fernando Paz", "email": "lfpaz@entradasya.bo", "password": "entradas123", "role": "customer" },
+  { "id": "u-org-1", "name": "Marcelo Quispe", "email": "organizador@entradasya.bo", "password": "entradas123", "role": "organizer" },
+  { "id": "u-org-2", "name": "Valeria Gutiérrez", "email": "valeria@productoraandes.bo", "password": "entradas123", "role": "organizer" },
+  { "id": "u-door-1", "name": "Diego Mamani", "email": "portero@entradasya.bo", "password": "entradas123", "role": "doorman" }
+]

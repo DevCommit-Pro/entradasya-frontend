@@ -1,0 +1,291 @@
+/* ==========================================================================
+   EntradasYA! — Tokens de diseño (fuente única de colores y tipografía)
+   --------------------------------------------------------------------------
+   Para cambiar la marca, edita SOLO estas dos variables. Todas las escalas,
+   pasteles y grises se recalculan a partir de ellas (OKLCH relativo).
+   El script `npm run brand` también las lee para regenerar logos e íconos.
+   ========================================================================== */
+
+:root {
+  --brand-primary: #0B2D91;     /* Azul */
+  --brand-complement: #06B6D4;  /* Celeste */
+}
+
+/* ==========================================================================
+   Tokens de Tailwind v4
+   - `inline`: las clases usan el valor calculado desde --brand-*.
+   - `static`: se emiten todas las variables aunque no se usen en clases,
+     para poder usarlas en CSS propio: var(--color-primary-300).
+   ========================================================================== */
+
+@theme static inline {
+  /* Quitamos la paleta por defecto de Tailwind: solo existen los colores de la marca. */
+  --color-*: initial;
+
+  /* ---------- Blanco y negro ---------- */
+  --color-white: #FFFFFF;
+  --color-black: #000000;
+
+  /* ---------- Primario ----------
+     `primary` es el color exacto de la marca. La escala usa luminosidad fija,
+     así que el azul #0B2D91 (L≈0.33) cae entre el 800 y el 900. */
+  --color-primary: var(--brand-primary);
+  --color-primary-50:  oklch(from var(--brand-primary) 0.97 min(c, 0.02) h);
+  --color-primary-100: oklch(from var(--brand-primary) 0.94 min(c, 0.04) h);
+  --color-primary-200: oklch(from var(--brand-primary) 0.88 min(c, 0.08) h);
+  --color-primary-300: oklch(from var(--brand-primary) 0.80 min(c, 0.12) h);
+  --color-primary-400: oklch(from var(--brand-primary) 0.70 min(c, 0.16) h);
+  --color-primary-500: oklch(from var(--brand-primary) 0.60 c h);
+  --color-primary-600: oklch(from var(--brand-primary) 0.52 c h);
+  --color-primary-700: oklch(from var(--brand-primary) 0.45 c h);
+  --color-primary-800: oklch(from var(--brand-primary) 0.38 c h);
+  --color-primary-900: oklch(from var(--brand-primary) 0.30 calc(c * 0.85) h);
+  --color-primary-950: oklch(from var(--brand-primary) 0.22 calc(c * 0.7) h);
+
+  /* ---------- Complementario ----------
+     El celeste #06B6D4 (L≈0.70) cae cerca del 400. En los oscuros se baja el
+     croma para que el tono no se desvíe al ajustarse a la gama de la pantalla. */
+  --color-complement: var(--brand-complement);
+  --color-complement-50:  oklch(from var(--brand-complement) 0.97 min(c, 0.02) h);
+  --color-complement-100: oklch(from var(--brand-complement) 0.94 min(c, 0.04) h);
+  --color-complement-200: oklch(from var(--brand-complement) 0.88 min(c, 0.08) h);
+  --color-complement-300: oklch(from var(--brand-complement) 0.80 min(c, 0.12) h);
+  --color-complement-400: oklch(from var(--brand-complement) 0.70 min(c, 0.19) h);
+  --color-complement-500: oklch(from var(--brand-complement) 0.64 c h);
+  --color-complement-600: oklch(from var(--brand-complement) 0.57 calc(c * 0.9) h);
+  --color-complement-700: oklch(from var(--brand-complement) 0.49 calc(c * 0.75) h);
+  --color-complement-800: oklch(from var(--brand-complement) 0.41 calc(c * 0.6) h);
+  --color-complement-900: oklch(from var(--brand-complement) 0.33 calc(c * 0.48) h);
+  --color-complement-950: oklch(from var(--brand-complement) 0.25 calc(c * 0.36) h);
+
+  /* ---------- Pasteles ----------
+     Luminosidad alta y croma bajo: pasteles de verdad, no solo tintes.
+     100 = el más suave (fondos), 300 = el más intenso (acentos suaves). */
+  --color-primary-pastel-100: oklch(from var(--brand-primary) 0.93 0.04 h);
+  --color-primary-pastel-200: oklch(from var(--brand-primary) 0.88 0.06 h);
+  --color-primary-pastel-300: oklch(from var(--brand-primary) 0.82 0.08 h);
+
+  --color-complement-pastel-100: oklch(from var(--brand-complement) 0.94 0.04 h);
+  --color-complement-pastel-200: oklch(from var(--brand-complement) 0.89 0.06 h);
+  --color-complement-pastel-300: oklch(from var(--brand-complement) 0.83 0.08 h);
+
+  /* ---------- Grises ----------
+     Casi neutros, con un toque del tono primario para que combinen con la marca. */
+  --color-gray-50:  oklch(from var(--brand-primary) 0.985 0.003 h);
+  --color-gray-100: oklch(from var(--brand-primary) 0.965 0.005 h);
+  --color-gray-200: oklch(from var(--brand-primary) 0.92  0.007 h);
+  --color-gray-300: oklch(from var(--brand-primary) 0.87  0.009 h);
+  --color-gray-400: oklch(from var(--brand-primary) 0.71  0.011 h);
+  --color-gray-500: oklch(from var(--brand-primary) 0.55  0.013 h);
+  --color-gray-600: oklch(from var(--brand-primary) 0.45  0.014 h);
+  --color-gray-700: oklch(from var(--brand-primary) 0.37  0.015 h);
+  --color-gray-800: oklch(from var(--brand-primary) 0.28  0.015 h);
+  --color-gray-900: oklch(from var(--brand-primary) 0.21  0.014 h);
+  --color-gray-950: oklch(from var(--brand-primary) 0.15  0.012 h);
+
+  /* ---------- Estados ---------- */
+  --color-success: oklch(0.60 0.15 150);
+  --color-success-soft: oklch(0.94 0.05 150);
+  --color-warning: oklch(0.75 0.16 75);
+  --color-warning-soft: oklch(0.95 0.05 85);
+  --color-danger: oklch(0.58 0.21 27);
+  --color-danger-soft: oklch(0.94 0.04 20);
+  --color-info: oklch(0.60 0.14 240);
+  --color-info-soft: oklch(0.94 0.04 240);
+
+  /* ---------- Alias semánticos (úsalos en los componentes) ---------- */
+  --color-bg: var(--color-white);            /* fondo de la página */
+  --color-surface: var(--color-gray-50);     /* tarjetas, paneles */
+  --color-fg: var(--color-gray-950);         /* texto principal */
+  --color-fg-muted: var(--color-gray-600);   /* texto secundario */
+  --color-line: var(--color-gray-200);       /* bordes, divisores */
+  --color-accent: var(--color-complement);   /* llamadas a la acción */
+  --color-link: var(--color-primary-600);    /* enlaces en texto */
+  --color-focus: var(--color-complement-600); /* anillo de foco: visible sobre blanco y sobre azul */
+
+  /* Texto sobre colores de marca. El celeste es claro: el texto encima va en
+     azul muy oscuro, nunca en blanco (blanco sobre celeste no alcanza contraste AA). */
+  --color-on-primary: var(--color-white);
+  --color-on-accent: var(--color-primary-950);
+
+  /* ---------- Tipografía ---------- */
+  --font-display: "Bricolage Grotesque Variable", "Bricolage Grotesque", system-ui, sans-serif;
+  --font-sans: "Figtree Variable", "Figtree", system-ui, sans-serif;
+
+  /* Escala clásica (Bringhurst): 12 · 14 · 16 · 18 · 21 · 24 · 36 · 48 · 60 · 72 px */
+  --text-*: initial;
+  --text-xs: 0.75rem;     --text-xs--line-height: 1rem;
+  --text-sm: 0.875rem;    --text-sm--line-height: 1.25rem;
+  --text-base: 1rem;      --text-base--line-height: 1.5rem;
+  --text-lg: 1.125rem;    --text-lg--line-height: 1.625rem;
+  --text-xl: 1.3125rem;   --text-xl--line-height: 1.875rem;
+  --text-2xl: 1.5rem;     --text-2xl--line-height: 2rem;
+  --text-3xl: 2.25rem;    --text-3xl--line-height: 2.625rem;
+  --text-4xl: 3rem;       --text-4xl--line-height: 1.1;
+  --text-5xl: 3.75rem;    --text-5xl--line-height: 1.05;
+  --text-6xl: 4.5rem;     --text-6xl--line-height: 1;
+
+  /* ---------- Movimiento ----------
+     Curvas y animaciones de la app. Se usan como `animate-rise`, `ease-out-quart`…
+     Todas se anulan con prefers-reduced-motion (ver @layer base). */
+  --ease-out-quart: cubic-bezier(0.25, 1, 0.5, 1);
+  --ease-spring: cubic-bezier(0.34, 1.56, 0.64, 1);
+
+  --animate-rise: rise 520ms var(--ease-out-quart) both;
+  --animate-fade: fade 280ms ease-out both;
+  --animate-stamp: stamp 460ms var(--ease-spring) both;
+  --animate-pop: pop 320ms var(--ease-spring) both;
+  --animate-shimmer: shimmer 1.4s linear infinite;
+  --animate-slide-up: slide-up 360ms var(--ease-out-quart) both;
+}
+
+@keyframes rise {
+  from { opacity: 0; transform: translateY(14px); }
+  to   { opacity: 1; transform: none; }
+}
+
+@keyframes fade {
+  from { opacity: 0; }
+  to   { opacity: 1; }
+}
+
+/* Sello de la portería: cae desde más grande y con un leve giro. */
+@keyframes stamp {
+  0%   { opacity: 0; transform: scale(1.6) rotate(-8deg); }
+  60%  { opacity: 1; }
+  100% { opacity: 1; transform: scale(1) rotate(-3deg); }
+}
+
+@keyframes pop {
+  from { opacity: 0; transform: scale(0.92); }
+  to   { opacity: 1; transform: none; }
+}
+
+@keyframes shimmer {
+  from { background-position: 200% 0; }
+  to   { background-position: -200% 0; }
+}
+
+@keyframes slide-up {
+  from { opacity: 0; transform: translateY(100%); }
+  to   { opacity: 1; transform: none; }
+}
+
+/* ==========================================================================
+   Utilidades propias
+   ========================================================================== */
+
+/* Muescas laterales de ticket (como el logo). Úsala en el contenedor de una entrada. */
+@utility ticket-notches {
+  --notch: 14px;
+  mask:
+    radial-gradient(circle at 0 50%, transparent var(--notch), black calc(var(--notch) + 0.5px)) left / 51% 100% no-repeat,
+    radial-gradient(circle at 100% 50%, transparent var(--notch), black calc(var(--notch) + 0.5px)) right / 51% 100% no-repeat;
+}
+
+/* Línea troquelada horizontal (separa el talón de la entrada). */
+@utility perforation {
+  background-image: radial-gradient(circle, var(--color-line) 1.5px, transparent 2px);
+  background-size: 10px 4px;
+  background-repeat: repeat-x;
+  background-position: center;
+  height: 4px;
+}
+
+/* Fondo animado de los skeletons. */
+@utility skeleton {
+  background-image: linear-gradient(
+    90deg,
+    var(--color-gray-100) 0%,
+    var(--color-gray-50) 40%,
+    var(--color-gray-100) 80%
+  );
+  background-size: 200% 100%;
+  animation: var(--animate-shimmer);
+}
+
+/* ==========================================================================
+   View Transitions (navegación entre rutas con `viewTransition`)
+   ========================================================================== */
+
+::view-transition-old(root),
+::view-transition-new(root) {
+  animation-duration: 220ms;
+  animation-timing-function: var(--ease-out-quart);
+}
+
+/* El cartel de un evento viaja de la tarjeta al detalle. */
+::view-transition-group(event-poster) {
+  animation-duration: 380ms;
+  animation-timing-function: var(--ease-out-quart);
+}
+
+/* ==========================================================================
+   Estilos base
+   ========================================================================== */
+
+@layer base {
+  html {
+    color-scheme: light;
+    -webkit-text-size-adjust: 100%;
+  }
+
+  body {
+    background-color: var(--color-bg);
+    color: var(--color-fg);
+    font-family: var(--font-sans);
+    font-size: var(--text-base);
+    line-height: var(--text-base--line-height);
+    -webkit-font-smoothing: antialiased;
+  }
+
+  /* Títulos: Bricolage Grotesque. Tamaños por defecto; las clases text-* los reemplazan. */
+  h1, h2, h3, h4 {
+    font-family: var(--font-display);
+    font-weight: 800;
+    letter-spacing: -0.02em;
+    text-wrap: balance;
+  }
+  h1 { font-size: var(--text-4xl); line-height: var(--text-4xl--line-height); }
+  h2 { font-size: var(--text-2xl); line-height: var(--text-2xl--line-height); }
+  h3 { font-size: var(--text-xl);  line-height: var(--text-xl--line-height); }
+  h4 { font-size: var(--text-lg);  line-height: var(--text-lg--line-height); font-weight: 700; }
+
+  p {
+    text-wrap: pretty;
+  }
+
+  a {
+    color: var(--color-link);
+    text-decoration-line: underline;
+    text-decoration-thickness: 1px;
+    text-underline-offset: 0.2em;
+  }
+  a:hover {
+    color: var(--color-primary-800);
+  }
+
+  ::selection {
+    background-color: var(--color-primary-pastel-200);
+    color: var(--color-primary-950);
+  }
+
+  :focus-visible {
+    outline: 3px solid var(--color-focus);
+    outline-offset: 2px;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    ::view-transition-group(*),
+    ::view-transition-old(*),
+    ::view-transition-new(*) {
+      animation: none !important;
+    }
+    *, *::before, *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+      scroll-behavior: auto !important;
+    }
+  }
+}

@@ -1,0 +1,239 @@
+[
+  {
+    "id": "e-tormenta-andina",
+    "organizerId": "u-org-1",
+    "name": "Tormenta Andina en vivo",
+    "description": "La banda que mezcla charango eléctrico con sintetizadores vuelve al Teatro al Aire Libre con su gira «Granizo». Dos horas de show, invitados sorpresa y el estreno de cuatro canciones nuevas. Apertura de puertas 18:30.",
+    "category": "concert",
+    "dayOffset": 12,
+    "time": "20:30",
+    "venue": "Teatro al Aire Libre Jaime Laredo",
+    "city": "La Paz",
+    "status": "published",
+    "featured": true,
+    "sectors": [
+      { "id": "s-ta-gen", "name": "General", "price": 150, "capacity": 2500, "available": 640 },
+      { "id": "s-ta-pref", "name": "Preferencia", "price": 260, "capacity": 1000, "available": 210 },
+      { "id": "s-ta-vip", "name": "VIP", "price": 480, "capacity": 250, "available": 18 }
+    ]
+  },
+  {
+    "id": "e-clasico-illimani",
+    "organizerId": "u-org-1",
+    "name": "Clásico paceño: Illimani FC vs. Deportivo Andino",
+    "description": "Fecha 18 del torneo. El clásico de la ciudad define quién llega primero a la recta final. Se recomienda llegar con anticipación: las puertas se abren dos horas antes del partido.",
+    "category": "sports",
+    "dayOffset": 5,
+    "time": "16:00",
+    "venue": "Estadio Hernando Siles",
+    "city": "La Paz",
+    "status": "published",
+    "featured": false,
+    "sectors": [
+      { "id": "s-ci-curva", "name": "Curva Sur", "price": 60, "capacity": 8000, "available": 1200 },
+      { "id": "s-ci-pref", "name": "Preferencia", "price": 120, "capacity": 6000, "available": 900 },
+      { "id": "s-ci-butaca", "name": "Butaca", "price": 250, "capacity": 1500, "available": 75 }
+    ]
+  },
+  {
+    "id": "e-jazz-patio",
+    "organizerId": "u-org-1",
+    "name": "Jazz en el patio: Cuarteto Illampu",
+    "description": "Una noche íntima de standards y composiciones propias en el patio colonial. Mesas para cuatro con servicio de cafetería. Aforo reducido.",
+    "category": "concert",
+    "dayOffset": 0,
+    "time": "20:00",
+    "venue": "Casa de la Cultura, patio central",
+    "city": "La Paz",
+    "status": "published",
+    "featured": false,
+    "sectors": [
+      { "id": "s-jp-gen", "name": "General", "price": 90, "capacity": 250, "available": 32 },
+      { "id": "s-jp-mesa", "name": "Mesa", "price": 160, "capacity": 60, "available": 4 }
+    ]
+  },
+  {
+    "id": "e-arq-nube",
+    "organizerId": "u-org-2",
+    "name": "Arquitectura de software en la nube: casos reales",
+    "description": "Cuatro equipos de ingeniería de empresas bolivianas cuentan cómo migraron sus sistemas a microservicios: qué salió bien, qué no y cuánto costó. Incluye panel de preguntas.",
+    "category": "talk",
+    "dayOffset": 8,
+    "time": "19:00",
+    "venue": "Auditorio Simón I. Patiño",
+    "city": "Cochabamba",
+    "status": "published",
+    "featured": false,
+    "sectors": [
+      { "id": "s-an-gen", "name": "General", "price": 80, "capacity": 300, "available": 41 },
+      { "id": "s-an-cert", "name": "Con certificado", "price": 150, "capacity": 120, "available": 12 }
+    ]
+  },
+  {
+    "id": "e-caporales-sur",
+    "organizerId": "u-org-2",
+    "name": "Noche de cumbia: Los Caporales del Sur",
+    "description": "La orquesta tropical más pedida de las fiestas cruceñas presenta su nuevo disco. Pista libre, barras habilitadas y estacionamiento en el predio.",
+    "category": "concert",
+    "dayOffset": 15,
+    "time": "22:00",
+    "venue": "Arena Equipetrol",
+    "city": "Santa Cruz",
+    "status": "published",
+    "featured": false,
+    "sectors": [
+      { "id": "s-cs-gen", "name": "General", "price": 120, "capacity": 3000, "available": 1450 },
+      { "id": "s-cs-vip", "name": "VIP", "price": 350, "capacity": 400, "available": 60 }
+    ]
+  },
+  {
+    "id": "e-casa-espiritus",
+    "organizerId": "u-org-1",
+    "name": "La casa de los espíritus",
+    "description": "Adaptación teatral en dos actos con elenco nacional y música en vivo. Duración aproximada: 2 horas 10 minutos con intermedio. Recomendada para mayores de 14 años.",
+    "category": "theater",
+    "dayOffset": 25,
+    "time": "20:00",
+    "venue": "Teatro Gran Mariscal",
+    "city": "Sucre",
+    "status": "published",
+    "featured": false,
+    "sectors": [
+      { "id": "s-ce-platea", "name": "Platea", "price": 140, "capacity": 600, "available": 230 },
+      { "id": "s-ce-palco", "name": "Palco", "price": 220, "capacity": 80, "available": 9 }
+    ]
+  },
+  {
+    "id": "e-sinfonica-cine",
+    "organizerId": "u-org-1",
+    "name": "Sinfónica Juvenil: bandas sonoras del cine",
+    "description": "Sesenta músicos jóvenes interpretan temas de películas que marcaron generaciones, con proyecciones sincronizadas en pantalla gigante.",
+    "category": "concert",
+    "dayOffset": 30,
+    "time": "19:30",
+    "venue": "Teatro Municipal Alberto Saavedra Pérez",
+    "city": "La Paz",
+    "status": "published",
+    "featured": false,
+    "sectors": [
+      { "id": "s-sc-platea", "name": "Platea", "price": 100, "capacity": 500, "available": 300 },
+      { "id": "s-sc-galeria", "name": "Galería", "price": 60, "capacity": 300, "available": 150 },
+      { "id": "s-sc-palco", "name": "Palco", "price": 200, "capacity": 40, "available": 40 }
+    ]
+  },
+  {
+    "id": "e-final-voley",
+    "organizerId": "u-org-2",
+    "name": "Final de la Liga de Vóley: Santa Cruz vs. Cochabamba",
+    "description": "La serie final se define en casa. Partido único por el título nacional femenino.",
+    "category": "sports",
+    "dayOffset": 9,
+    "time": "18:00",
+    "venue": "Coliseo de la Coronilla",
+    "city": "Cochabamba",
+    "status": "published",
+    "featured": false,
+    "sectors": [
+      { "id": "s-fv-gen", "name": "General", "price": 40, "capacity": 2500, "available": 0 },
+      { "id": "s-fv-pref", "name": "Preferencia", "price": 80, "capacity": 800, "available": 0 }
+    ]
+  },
+  {
+    "id": "e-foro-emprende",
+    "organizerId": "u-org-2",
+    "name": "Foro de emprendimiento: de la idea a la primera venta",
+    "description": "Jornada de charlas cortas y mentorías en grupo para emprendimientos en etapa inicial. Incluye almuerzo y material de trabajo.",
+    "category": "talk",
+    "dayOffset": 3,
+    "time": "09:00",
+    "venue": "Salones Los Tajibos",
+    "city": "Santa Cruz",
+    "status": "published",
+    "featured": false,
+    "sectors": [
+      { "id": "s-fe-gen", "name": "General", "price": 50, "capacity": 400, "available": 120 }
+    ]
+  },
+  {
+    "id": "e-feria-libro",
+    "organizerId": "u-org-1",
+    "name": "Feria Internacional del Libro",
+    "description": "Más de 150 editoriales, presentaciones de autores, talleres para niños y el pabellón del país invitado. La entrada es válida por un día.",
+    "category": "fair",
+    "dayOffset": 40,
+    "time": "10:00",
+    "venue": "Campo Ferial Chuquiago Marka",
+    "city": "La Paz",
+    "status": "published",
+    "featured": false,
+    "sectors": [
+      { "id": "s-fl-gen", "name": "Entrada general", "price": 15, "capacity": 20000, "available": 15000 }
+    ]
+  },
+  {
+    "id": "e-expo-emprende",
+    "organizerId": "u-org-2",
+    "name": "Expo Feria Santa Cruz: día del emprendedor",
+    "description": "Pabellones de industria, tecnología y gastronomía regional. El pase con estacionamiento incluye ingreso por la puerta 4.",
+    "category": "fair",
+    "dayOffset": 20,
+    "time": "10:00",
+    "venue": "Fexpocruz",
+    "city": "Santa Cruz",
+    "status": "published",
+    "featured": false,
+    "sectors": [
+      { "id": "s-ee-gen", "name": "General", "price": 35, "capacity": 10000, "available": 7200 },
+      { "id": "s-ee-auto", "name": "Con estacionamiento", "price": 70, "capacity": 1500, "available": 900 }
+    ]
+  },
+  {
+    "id": "e-altiplano-rock",
+    "organizerId": "u-org-1",
+    "name": "Festival Altiplano Rock",
+    "description": "Doce bandas, dos escenarios y un día entero de rock nacional. Line-up por confirmar.",
+    "category": "concert",
+    "dayOffset": 60,
+    "time": "14:00",
+    "venue": "Estadio Hernando Siles, explanada",
+    "city": "La Paz",
+    "status": "draft",
+    "featured": false,
+    "sectors": [
+      { "id": "s-ar-gen", "name": "General", "price": 180, "capacity": 6000, "available": 6000 },
+      { "id": "s-ar-vip", "name": "VIP", "price": 400, "capacity": 800, "available": 800 }
+    ]
+  },
+  {
+    "id": "e-risas-altura",
+    "organizerId": "u-org-1",
+    "name": "Stand-up: risas en la altura",
+    "description": "Cinco comediantes, una noche. Función cancelada por cambio de sede; las compras se reintegran automáticamente.",
+    "category": "theater",
+    "dayOffset": 6,
+    "time": "21:00",
+    "venue": "Teatro Achá",
+    "city": "Cochabamba",
+    "status": "cancelled",
+    "featured": false,
+    "sectors": [
+      { "id": "s-ra-gen", "name": "General", "price": 70, "capacity": 400, "available": 400 }
+    ]
+  },
+  {
+    "id": "e-anio-nuevo",
+    "organizerId": "u-org-1",
+    "name": "Concierto de temporada: Orquesta de Cámara",
+    "description": "Programa de Vivaldi, Piazzolla y compositores bolivianos contemporáneos.",
+    "category": "concert",
+    "dayOffset": -21,
+    "time": "19:30",
+    "venue": "Teatro Municipal Alberto Saavedra Pérez",
+    "city": "La Paz",
+    "status": "published",
+    "featured": false,
+    "sectors": [
+      { "id": "s-an2-platea", "name": "Platea", "price": 90, "capacity": 500, "available": 22 }
+    ]
+  }
+]
