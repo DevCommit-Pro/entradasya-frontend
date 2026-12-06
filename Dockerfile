@@ -1,17 +1,18 @@
-FROM node:24-alpine AS build
-
+FROM node:22-alpine AS builder
 WORKDIR /app
-
 COPY package.json package-lock.json ./
 RUN npm ci
-
 COPY . .
-
+ARG VITE_API_URL=/api
+ARG VITE_USE_MOCKS=false
+ARG VITE_API_TIMEOUT_MS=8000
+ENV VITE_API_URL=${VITE_API_URL} \
+    VITE_USE_MOCKS=${VITE_USE_MOCKS} \
+    VITE_API_TIMEOUT_MS=${VITE_API_TIMEOUT_MS}
 RUN npm run build
 
-FROM nginx:alpine AS runtime
-
-COPY --from=build /app/dist /usr/share/nginx/html
-COPY nginx.conf /etc/nginx/conf.d/default.conf
-
-EXPOSE 80
+FROM nginxinc/nginx-unprivileged:alpine AS prod
+COPY --from=builder --chown=101:101 /app/dist /usr/share/nginx/html
+COPY --chown=101:101 nginx.conf /etc/nginx/conf.d/default.conf
+USER 101
+EXPOSE 8080

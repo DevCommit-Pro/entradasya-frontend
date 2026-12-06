@@ -1,0 +1,15 @@
+.git
+.gitignore
+.env
+.env.*
+*.md
+node_modules/
+dist/
+coverage/
+nginx/
+scripts/
+.claude/
+public/mockServiceWorker.js
+*.log
+.vscode/
+.idea/
