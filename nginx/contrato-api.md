@@ -274,7 +274,7 @@ Cuerpo:
 
 ```json
 {
-  "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJ1LWNsaS0xIiwibmFtZSI6IkNhbWlsYSBSb2phcyIsImVtYWlsIjoiY2xpZW50ZUBlbnRyYWRhc3lhLmJvIiwicm9sZSI6ImN1c3RvbWVyIiwiZXhwIjoxNzk1MDAwMDAwfQ.firma",
+  "token": "<JWT firmado con HS256>",
   "user": {
     "id": "u-cli-1",
     "name": "Camila Rojas",
