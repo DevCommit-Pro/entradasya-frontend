@@ -12,6 +12,7 @@ ENV VITE_API_URL=${VITE_API_URL} \
 RUN npm run build
 
 FROM nginxinc/nginx-unprivileged:alpine AS prod
+LABEL org.opencontainers.image.source="https://github.com/DevCommit-Pro/entradasya-frontend"
 USER root
 RUN apk upgrade --no-cache
 COPY --from=builder --chown=101:101 /app/dist /usr/share/nginx/html
