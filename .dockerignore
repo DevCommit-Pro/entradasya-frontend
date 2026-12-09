@@ -13,3 +13,7 @@ public/mockServiceWorker.js
 *.log
 .vscode/
 .idea/
+*.key
+*.pem
+**/*.key
+**/*.pem
