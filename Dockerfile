@@ -7,6 +7,9 @@ RUN npm ci
 
 COPY . .
 
+ARG VITE_USE_MOCKS=false
+ARG VITE_API_URL=/api
+
 RUN npm run build
 
 FROM nginx:alpine AS runtime
