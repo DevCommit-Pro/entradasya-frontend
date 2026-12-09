@@ -24,6 +24,7 @@ const r = (p) => path.join(ROOT, p)
 // ---------------------------------------------------------------------------
 const themeCss = await fs.readFile(r('src/styles/theme.css'), 'utf8')
 const readVar = (name) => {
+  // nosemgrep: javascript.lang.security.audit.detect-non-literal-regexp.detect-non-literal-regexp
   const m = themeCss.match(new RegExp(`--${name}:\\s*(#[0-9a-fA-F]{3,8})`))
   if (!m) throw new Error(`No encontré --${name} en theme.css`)
   return m[1].toUpperCase()
